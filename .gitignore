@@ -1,0 +1,14 @@
+# Binários e arquivos de build
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Workspace e arquivos temporários
+go.work
+go.work.sum
+.DS_Store
+
